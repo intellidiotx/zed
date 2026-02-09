@@ -1,0 +1,10 @@
+[
+  {
+    "label": "Markdown Preview in Browser",
+    "command": "mdp",
+    "args": ["$ZED_FILE", "--detach"],
+    "allow_concurrent_runs": false,
+    "use_new_terminal": false,
+    "hide": "always"
+  }
+]

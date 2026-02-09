@@ -1,0 +1,80 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+  "outline_panel": {
+    "dock": "right"
+  },
+  "ssh_connections": [
+    {
+      "host": "uriel",
+      "args": [],
+      "projects": [
+        {
+          "paths": ["/export/scratch/lle/projects/claude-plugins"],
+        },
+      ],
+    },
+  ],
+  "ui_font_size": 18,
+  "buffer_font_size": 15,
+  "base_keymap": "VSCode",
+  "theme": {
+    "mode": "system",
+    "light": "One Dark Pro",
+    "dark": "One Dark Pro Night Flat",
+  },
+  "terminal": {
+    "shell": {
+      "program": "/home/lle/dotfiles/scripts/zed-tmux.sh",
+    },
+    "blinking": "terminal_controlled",
+    "alternate_scroll": "on",
+    "option_as_meta": false,
+    "dock": "bottom",
+    "default_height": 9999,
+    "working_directory": "current_project_directory",
+  },
+  "session": {
+    "trust_all_worktrees": true
+  },
+  "tab_bar": {
+    "show": false
+  },
+  "show_status_bar": false,
+  "autosave": "on_focus_change",
+  "vim_mode": true,
+  "icon_theme": "Catppuccin Frappé",
+  "auto_install_extensions": {
+    "one-dark-pro-enhanced": true,
+    "material-icon-theme": true,
+    "ruff": true,
+  },
+  "languages": {
+    "Python": {
+      "language_servers": ["basedpyright", "ruff"],
+      "formatter": {
+        "language_server": {
+          "name": "ruff"
+        }
+      }
+    }
+  },
+  "lsp": {
+    "basedpyright": {
+      "settings": {
+        "python": {
+          "pythonPath": ".venv/bin/python"
+        },
+        "basedpyright": {
+          "disableOrganizeImports": true
+        }
+      }
+    }
+  },
+}

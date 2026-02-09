@@ -1,0 +1,108 @@
+[
+  {
+    "bindings": {
+      "alt-b": "workspace::ToggleLeftDock",
+      "alt-s": "workspace::Save",
+      "alt-w": "pane::CloseActiveItem",
+      "alt-e": "file_finder::Toggle",
+      "alt-f": "buffer_search::Deploy",
+      "alt-h": "buffer_search::DeployReplace",
+      "alt-o": "workspace::Open",
+      "alt-[": "editor::Fold",
+      "alt-]": "editor::UnfoldLines",
+      "alt-shift-j": "workspace::ToggleBottomDock",
+      "alt-shift-e": "project_panel::ToggleFocus",
+      "alt-shift-p": "command_palette::Toggle",
+      "alt-shift-n": "workspace::NewWindow",
+      "alt-shift-w": "pane::CloseAllItems",
+      "ctrl-tab": "pane::ActivateNextItem",
+      "ctrl-shift-tab": "pane::ActivatePreviousItem",
+      "ctrl-alt-m": "workspace::ToggleZoom",
+      "alt-p f": "workspace::ToggleZoom",
+      "alt-p o": "outline_panel::ToggleFocus",
+      "alt-shift-f": "pane::DeploySearch",
+      "ctrl-p": null,
+      "ctrl-n": null,
+      "alt-n": "workspace::NewFile",
+      "alt-shift-c": "editor::ToggleFocus",
+    },
+  },
+  {
+    "context": "Editor || MarkdownPreview",
+    "bindings": {
+      "alt-m alt-h": "workspace::ActivatePaneLeft",
+      "alt-m alt-l": "workspace::ActivatePaneRight",
+      "alt-m alt-k": "workspace::ActivatePaneUp",
+      "alt-m alt-j": "workspace::ActivatePaneDown",
+      "alt-t alt-h": "workspace::SwapPaneLeft",
+      "alt-t alt-l": "workspace::SwapPaneRight",
+      "alt-t alt-k": "workspace::SwapPaneUp",
+      "alt-t alt-j": "workspace::SwapPaneDown",
+      "alt-t h": "pane::SplitLeft",
+      "alt-t l": "pane::SplitRight",
+      "alt-t k": "pane::SplitUp",
+      "alt-t j": "pane::SplitDown",
+    },
+  },
+  {
+    "context": "Editor",
+    "bindings": {
+      "alt-c": "editor::Copy",
+      "alt-v": "editor::Paste",
+      "alt-x": "editor::Cut",
+      "alt-a": "editor::SelectAll",
+      "ctrl-j": "terminal_panel::ToggleFocus",
+      "alt-shift-m p": ["task::Spawn", { "task_name": "Markdown Preview in Browser" }],
+    },
+  },
+  {
+    "context": "Terminal",
+    "bindings": {
+      "alt-c": "terminal::Copy",
+      "alt-v": "terminal::Paste",
+      "alt-w": null,
+      "ctrl-j": "workspace::ActivatePaneUp",
+      "alt-h": null,
+    },
+  },
+  {
+    "context": "ProjectPanel && not_editing",
+    "bindings": {
+      "r": "project_panel::Rename",
+    },
+  },
+  {
+    "context": "ProjectPanel && not_editing",
+    "bindings": {
+      "o": "project_panel::CollapseSelectedEntry",
+      "shift-o": "project_panel::CollapseAllEntries",
+    },
+  },
+  {
+    "context": "ProjectPanel",
+    "bindings": {
+      "alt-c": "project_panel::Copy",
+      "alt-v": "project_panel::Paste",
+    },
+  },
+  {
+    "context": "Terminal",
+    "bindings": {
+      "alt-t": null,
+    },
+  },
+  {
+    "context": "BufferSearchBar > Editor",
+    "bindings": {
+      "alt-c": null,
+      "alt-f c": "search::ToggleCaseSensitive",
+    },
+  },
+  {
+    "context": "ProjectSearchBar > Editor",
+    "bindings": {
+      "alt-c": null,
+      "alt-f c": "search::ToggleCaseSensitive",
+    },
+  },
+]

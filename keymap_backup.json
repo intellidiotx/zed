@@ -1,0 +1,63 @@
+[
+  {
+    "bindings": {
+      "alt-b": "workspace::ToggleLeftDock",
+      "alt-s": "workspace::Save",
+      "alt-w": "pane::CloseActiveItem",
+      "alt-e": "file_finder::Toggle",
+      "alt-f": "buffer_search::Deploy",
+      "alt-h": "buffer_search::DeployReplace",
+      "alt-o": "workspace::Open",
+      "alt-[": "editor::Fold",
+      "alt-]": "editor::UnfoldLines",
+      "alt-shift-j": "workspace::ToggleBottomDock",
+      "alt-shift-e": "project_panel::ToggleFocus",
+      "alt-shift-p": "command_palette::Toggle",
+      "alt-shift-n": "workspace::NewWindow",
+      "alt-shift-w": "pane::CloseAllItems",
+      "ctrl-tab": "pane::ActivateNextItem",
+      "ctrl-shift-tab": "pane::ActivatePrevItem",
+      "ctrl-alt-m": "workspace::ToggleZoom"
+    },
+  },
+  {
+    "context": "Editor",
+    "bindings": {
+      "alt-c": "editor::Copy",
+      "alt-v": "editor::Paste",
+      "alt-x": "editor::Cut",
+      "alt-a": "editor::SelectAll",
+      "ctrl-j": "terminal_panel::ToggleFocus",
+      "alt-m alt-h": ["workspace::ActivatePaneInDirection", "Left"],
+      "alt-m alt-l": ["workspace::ActivatePaneInDirection", "Right"],
+      "alt-m alt-k": ["workspace::ActivatePaneInDirection", "Up"],
+      "alt-m alt-j": ["workspace::ActivatePaneInDirection", "Down"],
+      "alt-t alt-h": ["workspace::SwapPaneInDirection", "Left"],
+      "alt-t alt-l": ["workspace::SwapPaneInDirection", "Right"],
+      "alt-t alt-k": ["workspace::SwapPaneInDirection", "Up"],
+      "alt-t alt-j": ["workspace::SwapPaneInDirection", "Down"],
+    },
+  },
+  {
+    "context": "Terminal",
+    "bindings": {
+      "alt-c": "terminal::Copy",
+      "alt-v": "terminal::Paste",
+      "alt-w": "pane::CloseActiveItem",
+      "ctrl-j": ["workspace::ActivatePaneInDirection", "Up"],
+    },
+  },
+  {
+    "context": "ProjectPanel",
+    "bindings": {
+      "alt-c": "project_panel::Copy",
+      "alt-v": "project_panel::Paste",
+    },
+  },
+  {
+    "context": "Terminal",
+    "bindings": {
+      "alt-t": null
+    }
+  }
+]

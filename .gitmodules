@@ -1,0 +1,3 @@
+[submodule "markdown-preview"]
+	path = markdown-preview
+	url = git@github.com:intellidiotx/markdown-preview.git
